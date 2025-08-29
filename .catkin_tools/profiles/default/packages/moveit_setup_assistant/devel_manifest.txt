@@ -1,11 +1,11 @@
 moveit_setup_assistant
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/cmake.lock /home/bikeda/fetch_noetic_ws/devel/./cmake.lock
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/lib/libmoveit_setup_assistant_tools.so /home/bikeda/fetch_noetic_ws/devel/lib/libmoveit_setup_assistant_tools.so
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/lib/libmoveit_setup_assistant_widgets.so /home/bikeda/fetch_noetic_ws/devel/lib/libmoveit_setup_assistant_widgets.so
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/lib/libmoveit_setup_assistant_tools.so.1.1.13 /home/bikeda/fetch_noetic_ws/devel/lib/libmoveit_setup_assistant_tools.so.1.1.13
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/lib/libmoveit_setup_assistant_widgets.so.1.1.13 /home/bikeda/fetch_noetic_ws/devel/lib/libmoveit_setup_assistant_widgets.so.1.1.13
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/lib/pkgconfig/moveit_setup_assistant.pc /home/bikeda/fetch_noetic_ws/devel/lib/pkgconfig/moveit_setup_assistant.pc
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/lib/moveit_setup_assistant/moveit_setup_assistant /home/bikeda/fetch_noetic_ws/devel/lib/moveit_setup_assistant/moveit_setup_assistant
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/lib/moveit_setup_assistant/collisions_updater /home/bikeda/fetch_noetic_ws/devel/lib/moveit_setup_assistant/collisions_updater
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/share/moveit_setup_assistant/cmake/moveit_setup_assistantConfig-version.cmake /home/bikeda/fetch_noetic_ws/devel/share/moveit_setup_assistant/cmake/moveit_setup_assistantConfig-version.cmake
-/home/bikeda/fetch_noetic_ws/devel/.private/moveit_setup_assistant/share/moveit_setup_assistant/cmake/moveit_setup_assistantConfig.cmake /home/bikeda/fetch_noetic_ws/devel/share/moveit_setup_assistant/cmake/moveit_setup_assistantConfig.cmake
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/cmake.lock /home/bikeda/fetch_noetic_new_ws/devel/./cmake.lock
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/lib/libmoveit_setup_assistant_tools.so /home/bikeda/fetch_noetic_new_ws/devel/lib/libmoveit_setup_assistant_tools.so
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/lib/libmoveit_setup_assistant_widgets.so /home/bikeda/fetch_noetic_new_ws/devel/lib/libmoveit_setup_assistant_widgets.so
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/lib/libmoveit_setup_assistant_tools.so.1.1.13 /home/bikeda/fetch_noetic_new_ws/devel/lib/libmoveit_setup_assistant_tools.so.1.1.13
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/lib/libmoveit_setup_assistant_widgets.so.1.1.13 /home/bikeda/fetch_noetic_new_ws/devel/lib/libmoveit_setup_assistant_widgets.so.1.1.13
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/lib/pkgconfig/moveit_setup_assistant.pc /home/bikeda/fetch_noetic_new_ws/devel/lib/pkgconfig/moveit_setup_assistant.pc
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/lib/moveit_setup_assistant/moveit_setup_assistant /home/bikeda/fetch_noetic_new_ws/devel/lib/moveit_setup_assistant/moveit_setup_assistant
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/lib/moveit_setup_assistant/collisions_updater /home/bikeda/fetch_noetic_new_ws/devel/lib/moveit_setup_assistant/collisions_updater
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/share/moveit_setup_assistant/cmake/moveit_setup_assistantConfig-version.cmake /home/bikeda/fetch_noetic_new_ws/devel/share/moveit_setup_assistant/cmake/moveit_setup_assistantConfig-version.cmake
+/home/bikeda/fetch_noetic_new_ws/devel/.private/moveit_setup_assistant/share/moveit_setup_assistant/cmake/moveit_setup_assistantConfig.cmake /home/bikeda/fetch_noetic_new_ws/devel/share/moveit_setup_assistant/cmake/moveit_setup_assistantConfig.cmake
