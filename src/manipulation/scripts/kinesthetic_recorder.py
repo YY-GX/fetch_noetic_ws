@@ -121,13 +121,13 @@ class KinestheticRecorder:
             
         # Save as CSV format
         csv_file = self.output_file + '.csv'
-        with open(csv_file, 'w', newline='') as file:
+        with open(csv_file, 'w') as file:
             writer = csv.writer(file)
             
             # Write header
             header = ['timestamp', 'frame_id']
             for joint_name in self.arm_joint_names:
-                header.extend([f'{joint_name}_pos', f'{joint_name}_vel', f'{joint_name}_eff'])
+                header.extend([joint_name + '_pos', joint_name + '_vel', joint_name + '_eff'])
             header.extend(['ee_x', 'ee_y', 'ee_z', 'ee_qx', 'ee_qy', 'ee_qz', 'ee_qw'])
             writer.writerow(header)
             
