@@ -1,0 +1,5 @@
+fetch_ros/fetch_description
+/home/bikeda/fetch_noetic_new_ws/devel/.private/fetch_description/cmake.lock /home/bikeda/fetch_noetic_new_ws/devel/./cmake.lock
+/home/bikeda/fetch_noetic_new_ws/devel/.private/fetch_description/lib/pkgconfig/fetch_description.pc /home/bikeda/fetch_noetic_new_ws/devel/lib/pkgconfig/fetch_description.pc
+/home/bikeda/fetch_noetic_new_ws/devel/.private/fetch_description/share/fetch_description/cmake/fetch_descriptionConfig-version.cmake /home/bikeda/fetch_noetic_new_ws/devel/share/fetch_description/cmake/fetch_descriptionConfig-version.cmake
+/home/bikeda/fetch_noetic_new_ws/devel/.private/fetch_description/share/fetch_description/cmake/fetch_descriptionConfig.cmake /home/bikeda/fetch_noetic_new_ws/devel/share/fetch_description/cmake/fetch_descriptionConfig.cmake
