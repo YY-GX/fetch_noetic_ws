@@ -1,0 +1,24 @@
+# Folders to ignore
+build/
+devel/
+logs/
+.ros/
+.vscode/
+
+# Files to ignore
+.DS_Store
+*.swp
+*.orig
+*.pyc
+
+# Source code folders to ignore
+# Based on your du -sh * output,
+# these folders contain large files
+# that are likely not essential source code.
+# You may need to review these to ensure they're not needed.
+
+# json folder is huge (516M), likely a data dump
+src/json/
+
+# opencv folder is huge (739M), likely a build or binary dependency
+src/opencv/
