@@ -17,6 +17,15 @@ class KinestheticRecorder:
         
         # Parameters
         self.output_file = rospy.get_param('~output_file', 'kinesthetic_demo')
+        
+        # Create bag_data directory if it doesn't exist
+        self.bag_data_dir = os.path.join(os.getcwd(), 'bag_data')
+        if not os.path.exists(self.bag_data_dir):
+            os.makedirs(self.bag_data_dir)
+            rospy.loginfo("Created bag_data directory: %s", self.bag_data_dir)
+        
+        # Update output file path to include bag_data directory
+        self.output_file = os.path.join(self.bag_data_dir, os.path.basename(self.output_file))
         self.ee_frame = rospy.get_param('~ee_frame', 'gripper_link')
         self.base_frame = rospy.get_param('~base_frame', 'base_link')
         
